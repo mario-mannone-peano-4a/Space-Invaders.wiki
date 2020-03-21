@@ -43,11 +43,8 @@ Il metodo setSize() imposta la dimensione dello spazio.
 > Implementazione e spiegazione della classe Intro
 
 Class Intro extends Space
-
 SPIEGARE PERCHé
-
 private int i=0
-
 SPIEGARE PERCHè
 
 
