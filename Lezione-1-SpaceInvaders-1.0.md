@@ -95,7 +95,7 @@ Perché richiamando il metodo this.repaint() che sarebbe la "forma esplicita" de
 Il metodo paint imposta il colore della scritta, la disegna e ne modifica il font.
 Tutto questo per ogni stringa che si va a disegnare.
 
-> Implementazione e spiegazione della classe SpaceInvaders
+> Implementazione e spiegazione della classe SpaceInvaders <
 La classe SpaceInvaders estende JFrame, quindi è una finestra sulla quale possiamo operare.
 L'oggetto di tipo Space serve a //continuare
 Richiamando il costruttore all'interno del metodo è possibile dare un nome alla nostra finestra.
