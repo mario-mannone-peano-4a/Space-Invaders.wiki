@@ -38,9 +38,9 @@ Il metodo setSize() imposta la dimensione dello spazio.
 **Sulla lezione 1 non verrà mostrato il suo funzionamento, ma il suo scopo è,dopo esser passati dalla classe Intro alla classe Space, il suo cambiamento attraverso i metodi sopracitati**
 
 > Implementazione e spiegazione della classe Intro
-`Class Intro extends Space`
+Class Intro extends Space
 SPIEGARE PERCHé
-`private int i=0`
+private int i=0
 SPIEGARE PERCHè
 
 
@@ -91,8 +91,17 @@ Thread.sleep(50);
 Questa classe è la schermata iniziale del videogioco, dove possiamo aggiungere i vari componenti attraverso dei metodi.
 I metodi setBackground e setSize configurano le varie impostazioni scritte sulla classe Intro, dove appunto possiamo lavorare. 
 Il ciclo for permette il movimento dinamico delle scritte da una dimensione grande a un carattere medio-piccolo
-Perché richiamando il metodo this.repaint() che sarebbe la "forma esplicita" del metodo paint(), lo richiama e quindi si "riduce".
-**CONTINUARE**
+Perché richiamando il metodo this.repaint() che sarebbe la "forma esplicita" del metodo paint(), e tramite il metodo Thread.sleep(50) lo richiama e "si riduce" la grandezza e l'altezza di quello che andremo a disegnare, cioè il metodo paint().
+Il metodo paint imposta il colore della scritta, la disegna e ne modifica il font.
+Tutto questo per ogni stringa che si va a disegnare.
+
+> Implementazione e spiegazione della classe SpaceInvaders
+La classe SpaceInvaders estende JFrame, quindi è una finestra sulla quale possiamo operare.
+L'oggetto di tipo Space serve a //continuare
+Richiamando il costruttore all'interno del metodo è possibile dare un nome alla nostra finestra.
+Possiamo addirittura mettere il comando per chiudere la finestra di gioco e ridimensionare la nostra finestra, che sul mio programma è settata su false quindi l'utente non può ridimensionarla.
+La creazione di un'oggetto e fare this.add(intro) permette di aggiungere alla finestra l'implementazione della classe Intro, impacchettarla, renderla visibile, "attivarla" e aggiungere lo spazio.
+
 
 
 
