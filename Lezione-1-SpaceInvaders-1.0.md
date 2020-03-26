@@ -8,7 +8,7 @@ Creiamo una classe Space, una classe Intro e una classe denominata SpaceInvaders
 `Class Space extends Canvas `
 
 La classe Space rappresenta lo spazio all'interno del gioco, dove facciamo muovere i componenti.
-Estende Canvas perché, si tratta di "componenti dinamici" **disegnati** attraverso il metodo paint() che vedremo più avanti. //Da cambiare//
+Estende Canvas perché, si tratta di "componenti dinamici" **disegnati** attraverso il metodo paint().
 
 Space() {
 
@@ -42,10 +42,10 @@ Il metodo setSize() imposta la dimensione dello spazio.
 
 > Implementazione e spiegazione della classe Intro
 
-Class Intro extends Space
-SPIEGARE PERCHé
-private int i=0
-SPIEGARE PERCHè
+`Class Intro extends Space`
+
+La classe Intro estende la classe Space perchè deve operare dentro la classe che permette di aggiungere dettagli sempre dentro lo spazio della nostra introduzione.
+
 
 
 
@@ -105,7 +105,6 @@ Tutto questo per ogni stringa che si va a disegnare.
 >Implementazione e spiegazione della classe SpaceInvaders 
 
 La classe SpaceInvaders estende JFrame, quindi è una finestra sulla quale possiamo operare.
-L'oggetto di tipo Space serve a //continuare
 
 Richiamando il costruttore all'interno del metodo è possibile dare un nome alla nostra finestra.
 Possiamo addirittura mettere il comando per chiudere la finestra di gioco e ridimensionare la nostra finestra, che sul mio programma è settata su false quindi l'utente non può ridimensionarla.
