@@ -111,6 +111,20 @@ Possiamo addirittura mettere il comando per chiudere la finestra di gioco e ridi
 
 La creazione di un'oggetto e fare this.add(intro) permette di aggiungere alla finestra l'implementazione della classe Intro, impacchettarla, renderla visibile, "attivarla" e aggiungere lo spazio.
 
+**SpaceInvaders 1.1**
+> La classe SpaceInvaders
+
+Ho aggiunto solo un metodo **setIgnoreRepaint(true)** che serve a ....................................................
+
+> La classe Intro
+
+Ho aggiunto l'attributo BufferStrategy che serve a rappresentare il meccanismo con cui organizzare la memoria complessa su un particolare Canvas o Window. 
+Disegna su un singolo buffer posteriore e quindi sposta i contenuti in primo piano (display) in un unico passaggio, copiando i dati o spostando il puntatore video. Spostando il puntatore video si scambiano i buffer in modo che il primo buffer disegnato diventi il ​​buffer anteriore o ciò che è attualmente visualizzato sul dispositivo;
+
+g.dispose() consente di riallocare le risorse utilizzate dal Graphics per altri scopi.
+
+strategy.show() serve a mostrare la strategia del buffer.
+
 
 
 
