@@ -3,94 +3,12 @@
 
 Creiamo una classe Space, una classe Intro e una classe denominata SpaceInvaders.
 
-> Implementazione e spiegazione della classe Space
+> Spiegazione della classe Space
 
 `Class Space extends Canvas `
 
 La classe Space rappresenta lo spazio all'interno del gioco, dove facciamo muovere i componenti.
 Estende Canvas perché, si tratta di "componenti dinamici" **disegnati** attraverso il metodo paint().
-
-Space() {
-
-
-
-
-System.out.println("Setting canvas background and dimentions");
-
-
-
-
-setBackground(Color.BLACK);
-
-
-
-
-setSize(800, 600);
-
-
-
-
-} 
-
-L'istruzione di stampa serve solo a informare l'utente che il programma sta impostando il background del canvas e le dimensioni.
-
-Il  metodo setBackground() imposta lo sfondo io ad esempio ho impostato il nero.
-
-Il metodo setSize() imposta la dimensione dello spazio.
-
-**Sulla lezione 1 non verrà mostrato il suo funzionamento, ma il suo scopo è,dopo esser passati dalla classe Intro alla classe Space, il suo cambiamento attraverso i metodi sopracitati**
-
-> Implementazione e spiegazione della classe Intro
-
-`Class Intro extends Space`
-
-La classe Intro estende la classe Space perchè deve operare dentro la classe che permette di aggiungere dettagli sempre dentro lo spazio della nostra introduzione.
-
-
-
-
-
-public void run() throws InterruptedException {
-
-
-
-
-setBackground(Color.BLACK);
-
-
-
-
-setSize(800, 600);
-
-
-
-
-for (i = 100; i >= 0; i -= 1) {
-
-
-
-
- System.out.println("i: " + i);
-
-
-
-
-this.repaint();
-
-
-
-
-Thread.sleep(50);
-
-
-
-
-}
-
-
-
-
-}
 
 Questa classe è la schermata iniziale del videogioco, dove possiamo aggiungere i vari componenti attraverso dei metodi.
 
@@ -102,7 +20,7 @@ Perché richiamando il metodo this.repaint() che sarebbe la "forma esplicita" de
 Il metodo paint imposta il colore della scritta, la disegna e ne modifica il font.
 Tutto questo per ogni stringa che si va a disegnare.
 
->Implementazione e spiegazione della classe SpaceInvaders 
+> Spiegazione della classe SpaceInvaders 
 
 La classe SpaceInvaders estende JFrame, quindi è una finestra sulla quale possiamo operare.
 
@@ -112,9 +30,6 @@ Possiamo addirittura mettere il comando per chiudere la finestra di gioco e ridi
 La creazione di un'oggetto e fare this.add(intro) permette di aggiungere alla finestra l'implementazione della classe Intro, impacchettarla, renderla visibile, "attivarla" e aggiungere lo spazio.
 
 **SpaceInvaders 1.1**
-> La classe SpaceInvaders
-
-Ho aggiunto solo un metodo **setIgnoreRepaint(true)** che serve a ....................................................
 
 > La classe Intro
 
@@ -124,6 +39,8 @@ Disegna su un singolo buffer posteriore e quindi sposta i contenuti in primo pia
 g.dispose() consente di riallocare le risorse utilizzate dal Graphics per altri scopi.
 
 strategy.show() serve a mostrare la strategia del buffer.
+
+Ho aggiunto un'istruzione che serve a disegnare un rettangolo in base alla dimensione della finestra da impostare, modificabile nella classe SpaceInvaders.
 
 
 
